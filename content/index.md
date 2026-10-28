@@ -207,6 +207,11 @@ title: Welcome to NKUstat-exam-note website
 
 ---
 
+### 高等概率论（研究生）
+
+<!-- submission:df9951bc-32a7-41d6-a72e-f8439b3ba075 -->
+> [[高等概率论（研究生）/2026-2027学年第一学期研究生高等概率论第一次月考-df9951bc.pdf|2026-2027学年第一学期研究生高等概率论第一次月考]]
+
 # TODO
 数学分析|
 高等代数|
@@ -241,7 +246,7 @@ python 与大数据分析软件|
 (加粗的尚未收录，期待投稿)
 
 # Contribution List
-子一、王震宇、张恒瑞、韦承成、晚起鱼、HS-stat、盐粒、Eurekaimer、Sunrise、乔彦博、Kizuna、皮皮、刘雨嘉...
+子一、王震宇、张恒瑞、韦承成、晚起鱼、HS-stat、盐粒、Eurekaimer、Sunrise、乔彦博、Kizuna、皮皮、刘雨嘉、Jiang-math&stats
 
 
 
