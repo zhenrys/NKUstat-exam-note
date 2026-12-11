@@ -209,8 +209,6 @@ title: Welcome to NKUstat-exam-note website
 
 ### 高等概率论（研究生）
 
-<!-- submission:d6047248-61c9-4345-bca5-e8cb6d7b5537 -->
-> [[高等概率论（研究生）/2026-2027第一学期高等统计1第二次月考-d6047248.pdf|2026-2027第一学期高等统计1第二次月考]]
 
 
 <!-- submission:df9951bc-32a7-41d6-a72e-f8439b3ba075 -->
