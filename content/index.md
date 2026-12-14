@@ -257,7 +257,7 @@ python 与大数据分析软件|
 (加粗的尚未收录，期待投稿)
 
 # Contribution List
-子一、王震宇、张恒瑞、韦承成、晚起鱼、HS-stat、盐粒、Eurekaimer、Sunrise、乔彦博、Kizuna、皮皮、刘雨嘉、Jiang-math&stats
+子一、王震宇、张恒瑞、韦承成、晚起鱼、HS-stat、盐粒、Eurekaimer、Sunrise、乔彦博、Kizuna、皮皮、刘雨嘉、Jiang-math&stats、$Cr_2 O_7$
 
 
 
